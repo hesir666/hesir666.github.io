@@ -1,0 +1,287 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>贺帅通的劳动教育纪实 - 在劳动中理解价值，在工具中看见人</title><meta name="author" content="贺帅通"><meta name="copyright" content="贺帅通"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="劳动教育课程个人纪实主页，记录观影思考、Python 数据清洗实践与劳动价值体悟。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="贺帅通的劳动教育纪实">
+<meta property="og:url" content="https://hesir666.github.io/index.html">
+<meta property="og:site_name" content="贺帅通的劳动教育纪实">
+<meta property="og:description" content="劳动教育课程个人纪实主页，记录观影思考、Python 数据清洗实践与劳动价值体悟。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://hesir666.github.io/img/avatar.png">
+<meta property="article:author" content="贺帅通">
+<meta property="article:tag" content="劳动教育, 观影记录, Python数据清洗, Hexo博客, 贺帅通">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://hesir666.github.io/img/avatar.png"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "贺帅通的劳动教育纪实",
+  "alternateName": [
+    "在劳动中理解价值，在工具中看见人",
+    "hesir666.github.io"
+  ],
+  "url": "https://hesir666.github.io/"
+}</script><link rel="shortcut icon" href="/img/favicon.png"><link rel="canonical" href="https://hesir666.github.io/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css?v=5.7.3"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        try {
+          const data = { value }
+
+          if (ttl != null) {
+            data.expiry = Date.now() + ttl * 86400000
+          }
+
+          localStorage.setItem(key, JSON.stringify(data))
+        } catch (e) {
+          console.error(e)
+        }
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return
+
+        try {
+          const data = JSON.parse(itemStr)
+
+          if (data.expiry && Date.now() > data.expiry) {
+            localStorage.removeItem(key)
+            return
+          }
+
+          return data.value
+        } catch {
+          localStorage.removeItem(key)
+        }
+      }
+    }
+
+    const scriptCache = new Map()
+    const cssCache = new Map()
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => {
+        if (scriptCache.has(url)) {
+          return scriptCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const script = document.createElement('script')
+
+          script.src = url
+          script.async = true
+
+          for (const key in attr) {
+            script.setAttribute(key, attr[key])
+          }
+
+          script.onload = resolve
+          script.onerror = reject
+
+          document.head.appendChild(script)
+        })
+
+        scriptCache.set(url, promise)
+
+        return promise
+      },
+      getCSS: (url, id) => {
+        if (cssCache.has(url)) {
+          return cssCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const link = document.createElement('link')
+
+          link.rel = 'stylesheet'
+          link.href = url
+
+          if (id) {
+            link.id = id
+          }
+
+          link.onload = resolve
+          link.onerror = reject
+
+          document.head.appendChild(link)
+        })
+
+        cssCache.set(url, promise)
+
+        return promise
+      },
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!false && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const metaThemeColor = document.querySelector('meta[name="theme-color"]')
+      const activateDarkMode = () => {
+        document.documentElement.dataset.theme = 'dark'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', '#0d0d0d')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.dataset.theme = 'light'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', '#ffffff')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: undefined,
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":false},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'null',
+  Snackbar: undefined,
+  infinitegrid: {
+    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid@4.13.1/dist/infinitegrid.min.js',
+    buttonText: '加载更多',
+    errorText: '画廊加载失败'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '贺帅通的劳动教育纪实',
+  isHighlightShrink: false,
+  isToc: false,
+  pageType: 'home'
+}</script><link rel="stylesheet" href="/css/custom.css"><meta name="generator" content="Hexo 8.1.2"></head><body><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="/img/avatar.png" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">3</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">7</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">2</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><span> 关于</span></a></div></div></div></div><div class="page" id="body-wrap"><header class="full_page" id="page-header" style="background-image: url(/img/banner.png);"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><span class="site-name">贺帅通的劳动教育纪实</span></a></span><div id="menus"><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><span> 关于</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="site-info"><h1 id="site-title">贺帅通的劳动教育纪实</h1><div id="site-subtitle"><span id="subtitle"></span></div></div><div id="scroll-down"><i class="fas fa-angle-down scroll-down-effects"></i></div></header><main class="layout" id="content-inner"><div class="recent-posts nc" id="recent-posts"><div class="recent-post-items"><div class="recent-post-item"><div class="recent-post-info no-cover"><a class="article-title" href="/2026/12/26/Python%20%E6%95%B0%E6%8D%AE%E6%B8%85%E6%B4%97%E5%AE%9E%E8%B7%B5%E8%AE%B0%E5%BD%95/" title="Python 数据清洗实践记录">Python 数据清洗实践记录</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2026-12-26T13:00:00.000Z" title="发表于 2026-12-26 21:00:00">2026-12-26</time></span><span class="article-meta"><span class="article-meta-separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E6%95%B0%E6%8D%AE%E5%AE%9E%E8%B7%B5/">数据实践</a></span></div><div class="content">本次实践使用《Python 程序设计》课程所学，对「上海餐饮数据.csv」进行批量清洗，交付可复现的 result.py 脚本以及 上海餐饮_清洗后.csv、上海餐饮_清洗后.xlsx。原始数据共 96,398 行、12 列（其中 2 列为全空无表头列），清洗后共 64,029 行、9 列，无缺失值。 一、数据清洗的主要步骤   阶段 处理内容 结果行数    任务 1 读取探查 read_csv(encoding=&quot;utf-8-sig&quot;) 读入并建立副本，shape&#x2F;info&#x2F;isnull().sum() 探查结构与缺失 96,398   任务 2 无效字段与格式 dropna(axis=1, how=&quot;all&quot;) 删除两列全空列；删除常量「城市」列；str.strip() 去除行政区前后空格 96,398   任务 3 重复数据 先 drop_duplicates() 删除全字段完全重复 18,714 行；再按 subset=[&quot;类别&quot;,&quot;行政区&quot;,&quot;Lng&quot...</div></div></div><div class="recent-post-item"><div class="recent-post-info no-cover"><a class="article-title" href="/2026/12/26/%E3%80%8A%E4%B9%90%E4%B8%9A%E4%B8%AD%E5%9B%BD%C2%B7%E7%AC%AC%E4%BA%8C%E5%AD%A3%E3%80%8B%E8%A7%82%E5%BD%B1%E8%AE%B0%E5%BD%95/" title="《乐业中国·第二季》观影记录">《乐业中国·第二季》观影记录</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2026-12-26T12:30:00.000Z" title="发表于 2026-12-26 20:30:00">2026-12-26</time></span><span class="article-meta"><span class="article-meta-separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E8%A7%82%E5%BD%B1%E7%BA%AA%E5%AE%9E/">观影纪实</a></span></div><div class="content">《乐业中国·第二季》把镜头对准普通劳动者的工作现场。我更留意具体动作：谁在重复标准化流程，谁在应对突发状况，谁在组织人和资源。 片中不少环节属于重复、标准化的劳动，例如货物分拣、单据录入、包裹打包、常规客服应答和固定参数的加工操作。这类任务规则清晰、可度量，理论上适合交给自动化设备或信息系统批量执行，让人从高强度重复中解放出来。但纪录片也一次次呈现了自动化的边界：配送途中遇到封路、暴雨和临时改址，需要骑手结合现场情况重新规划路线；车间老师傅听声音、摸手感就能判断设备状态是否异常；面对客户投诉与多方协调，仍然需要人耐心沟通、解释并承担结果。 由此可以清楚区分三类劳动：搬运、装配、配送主要体现体力劳动；设备调试、维修、质检与数据录入整理体现技术技能劳动；排班调度、接单决策、风险承担与团队信任则属于组织决策与承担风险的劳动。它们不是彼此替代的关系，而是共同支撑一次服务、一件产品完整落地。劳动者的价值也不止于“完成了多少件”，责任心、经验判断和临场应变同样在创造价值。 联系专业学习，程序与算法能减轻重复劳动，但我不想只做会执行指令的人。在 Python 数据清洗实践中，我负责定义判重口径...</div></div></div><div class="recent-post-item"><div class="recent-post-info no-cover"><a class="article-title" href="/2026/12/26/%E3%80%8A%E5%A5%87%E8%BF%B9%C2%B7%E7%AC%A8%E5%B0%8F%E5%AD%A9%E3%80%8B%E8%A7%82%E5%BD%B1%E8%AE%B0%E5%BD%95/" title="《奇迹·笨小孩》观影记录">《奇迹·笨小孩》观影记录</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2026-12-26T12:00:00.000Z" title="发表于 2026-12-26 20:00:00">2026-12-26</time></span><span class="article-meta"><span class="article-meta-separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E8%A7%82%E5%BD%B1%E7%BA%AA%E5%AE%9E/">观影纪实</a></span></div><div class="content">观看《奇迹·笨小孩》，我没有停留在“努力就能成功”的故事外壳，而是拆解影片中不同劳动的分工，看哪些环节机器能接手、哪些离不开人。 影片里最明显的重复、标准化劳动，集中在手机零件的拆解、清洗、贴片、分拣和包装流水线上。这类工作动作固定、判定标准相对明确，理论上可以交给自动化设备完成，机器在一致性、连续作业和耐力上也确实更有优势。景浩承接订单后之所以要组织厂房和赶工，正是因为靠人手重复执行这些动作既慢又容易疲劳出错。 但真正让项目走到交付的，恰恰是机器难以替代的环节：老梁和工友在手工返修、质检时凭经验发现零件细微偏差；设备突然故障时需要有人当场判断原因、临时调整工序；订单、资金、工期同时承压时，景浩要奔走沟通厂房、协调工人、说服客户并承担违约风险。这些场景里有体力劳动，有技术技能劳动，也有组织决策与承担风险的劳动，三类劳动彼此咬合，才撑起了整个项目。 这让我重新理解“劳动者的价值”。如果只把劳动理解成动手干活，就会低估责任心、经验判断、临场应变和团队之间的信任这些看不见的投入。结合我在《Python 程序设计》课程中的学习体会，写脚本可以替代大量重复点击与逐行核对，但清洗规则怎么定、...</div></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="/img/avatar.png" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">贺帅通</div><div class="author-info-description">贺帅通｜学号 202615005245｜2班｜劳动教育课程个人纪实</div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">3</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">7</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">2</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/hesir666"><i class="fab fa-github"></i><span>GitHub</span></a></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">本博客记录劳动教育课程的观影思考、Python 数据清洗实践与劳动价值体悟。</div></div><div class="sticky_layout"><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/12/26/Python%20%E6%95%B0%E6%8D%AE%E6%B8%85%E6%B4%97%E5%AE%9E%E8%B7%B5%E8%AE%B0%E5%BD%95/" title="Python 数据清洗实践记录">Python 数据清洗实践记录</a><time datetime="2026-12-26T13:00:00.000Z" title="发表于 2026-12-26 21:00:00">2026-12-26</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/12/26/%E3%80%8A%E4%B9%90%E4%B8%9A%E4%B8%AD%E5%9B%BD%C2%B7%E7%AC%AC%E4%BA%8C%E5%AD%A3%E3%80%8B%E8%A7%82%E5%BD%B1%E8%AE%B0%E5%BD%95/" title="《乐业中国·第二季》观影记录">《乐业中国·第二季》观影记录</a><time datetime="2026-12-26T12:30:00.000Z" title="发表于 2026-12-26 20:30:00">2026-12-26</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/12/26/%E3%80%8A%E5%A5%87%E8%BF%B9%C2%B7%E7%AC%A8%E5%B0%8F%E5%AD%A9%E3%80%8B%E8%A7%82%E5%BD%B1%E8%AE%B0%E5%BD%95/" title="《奇迹·笨小孩》观影记录">《奇迹·笨小孩》观影记录</a><time datetime="2026-12-26T12:00:00.000Z" title="发表于 2026-12-26 20:00:00">2026-12-26</time></div></div></div></div><div class="card-widget card-categories"><div class="item-headline"><i class="fas fa-folder-open"></i><span>分类</span></div>
+          <ul class="card-category-list" id="aside-cat-list">
+            <li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E6%95%B0%E6%8D%AE%E5%AE%9E%E8%B7%B5/"><span class="card-category-list-name">数据实践</span><span class="card-category-list-count">1</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E8%A7%82%E5%BD%B1%E7%BA%AA%E5%AE%9E/"><span class="card-category-list-name">观影纪实</span><span class="card-category-list-count">2</span></a></li>
+          </ul></div><div class="card-widget card-tags"><div class="item-headline"><i class="fas fa-tags"></i><span>标签</span></div><div class="card-tag-cloud"><a href="/tags/%E8%87%AA%E5%8A%A8%E5%8C%96%E8%BE%B9%E7%95%8C/" style="font-size: 1.1em; color: #999">自动化边界</a> <a href="/tags/Python/" style="font-size: 1.1em; color: #999">Python</a> <a href="/tags/%E8%A7%82%E5%BD%B1%E6%80%9D%E8%80%83/" style="font-size: 1.3em; color: #99a1ac">观影思考</a> <a href="/tags/%E5%8A%B3%E5%8A%A8%E6%95%99%E8%82%B2/" style="font-size: 1.5em; color: #99a9bf">劳动教育</a> <a href="/tags/%E6%95%B0%E6%8D%AE%E6%B8%85%E6%B4%97/" style="font-size: 1.1em; color: #999">数据清洗</a> <a href="/tags/Pandas/" style="font-size: 1.1em; color: #999">Pandas</a> <a href="/tags/%E5%8A%B3%E5%8A%A8%E4%BB%B7%E5%80%BC/" style="font-size: 1.1em; color: #999">劳动价值</a></div></div><div class="card-widget card-archives">
+    <div class="item-headline"><i class="fas fa-archive"></i><span>归档</span></div>
+  
+    <ul class="card-archive-list">
+      
+        <li class="card-archive-list-item">
+          <a class="card-archive-list-link" href="/archives/2026/12/">
+            <span class="card-archive-list-date">
+              十二月 2026
+            </span>
+            <span class="card-archive-list-count">3</span>
+          </a>
+        </li>
+      
+    </ul>
+  </div><div class="card-widget card-webinfo"><div class="item-headline"><i class="fas fa-chart-line"></i><span>网站信息</span></div><div class="webinfo"><div class="webinfo-item"><div class="item-name">文章数目 :</div><div class="item-count">3</div></div><div class="webinfo-item"><div class="item-name">本站访客数 :</div><div class="item-count" id="busuanzi_value_site_uv"><i class="fa-solid fa-spinner fa-spin"></i></div></div><div class="webinfo-item"><div class="item-name">本站总浏览量 :</div><div class="item-count" id="busuanzi_value_site_pv"><i class="fa-solid fa-spinner fa-spin"></i></div></div><div class="webinfo-item"><div class="item-name">最后更新时间 :</div><div class="item-count" id="last-push-date" data-lastPushDate="2026-12-26T16:16:18.004Z"><i class="fa-solid fa-spinner fa-spin"></i></div></div></div></div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2025 - 2026 By 贺帅通</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 8.1.2</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.7.3</a></span></div><div class="footer_custom_text">贺帅通 · 202615005245 · 2班 · 劳动教育课程成果</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=5.7.3"></script><script src="/js/main.js?v=5.7.3"></script><div class="js-pjax"><script>window.typedJSFn = {
+  _seq: 0,
+  init: str => {
+    window.typed = new Typed('#subtitle', Object.assign({
+      strings: str,
+      startDelay: 300,
+      typeSpeed: 150,
+      loop: true,
+      backSpeed: 50,
+    }, null))
+  },
+  run: subtitleType => {
+    const seq = ++window.typedJSFn._seq
+    const invoke = () => {
+      if (seq === window.typedJSFn._seq) subtitleType()
+    }
+
+    if (false) {
+      if (typeof Typed === 'function') invoke()
+      else btf.getScript('https://cdn.jsdelivr.net/npm/typed.js@3.0.0/dist/typed.umd.min.js').then(invoke)
+    } else {
+      invoke()
+    }
+  },
+  fetchSubtitle: (fetcher, parser) => {
+    const seq = window.typedJSFn._seq
+    Promise.resolve()
+      .then(fetcher)
+      .then(parser)
+      .then(({ content, extra = [] }) => {
+        if (seq !== window.typedJSFn._seq) return
+        typedJSFn.processSubtitle(content, extra)
+      })
+      .catch(err => {
+        if (seq !== window.typedJSFn._seq) return
+        console.error('Failed to get the subtitle API:', err)
+        typedJSFn.processSubtitle(["在劳动中理解价值，在工具中看见人"])
+      })
+  },
+  processSubtitle: (content, extraContents = []) => {
+    if (false) {
+      const sub = ["在劳动中理解价值，在工具中看见人"].slice()
+
+      if (extraContents.length > 0) {
+        sub.unshift(...extraContents)
+      }
+
+      if (typeof content === 'string') {
+        sub.unshift(content)
+      } else if (Array.isArray(content)) {
+        sub.unshift(...content)
+      }
+
+      sub.length > 0 && typedJSFn.init(sub)
+    } else {
+      document.getElementById('subtitle').textContent = typeof content === 'string' ? content :
+        (Array.isArray(content) && content.length > 0 ? content[0] : '')
+    }
+  }
+}
+btf.addGlobalFn('pjaxSendOnce', () => {
+  window.typedJSFn._seq++
+  typed && typed.destroy()
+  window.typed = null
+}, 'typedDestroy')
+</script><script>function subtitleType () {
+  typedJSFn.processSubtitle(["在劳动中理解价值，在工具中看见人"])
+}
+typedJSFn.run(subtitleType)</script></div><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>
